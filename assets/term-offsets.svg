@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="237" viewBox="0 0 940 237" role="img"><title>English excerpt with two suggested edits at offsets 7–13 and 21–29.</title>
+<rect x="0" y="0" width="940" height="237" rx="12" fill="#f2eefb"/>
+<text x="34" y="40" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#574098">UL ARC TOOLS    /    EDITORIAL REVIEW</text>
+<text x="34" y="85" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#232037">Please log-in to the helpdesk.</text>
+<text x="36" y="136" font-family="monospace" font-size="18" font-weight="600" fill="#574098">7–13</text>
+<text x="36" y="173" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#232037">log-in   →   log in</text>
+<text x="488" y="136" font-family="monospace" font-size="18" font-weight="600" fill="#574098">21–29</text>
+<text x="488" y="173" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#232037">helpdesk   →   help desk</text>
+<rect x="36" y="101" width="410" height="3" rx="0" fill="#9f88db"/>
+<rect x="488" y="101" width="412" height="3" rx="0" fill="#9f88db"/>
+<text x="36" y="213" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#4a4063">English excerpt    ·    Character ranges start at zero and exclude the end position.</text>
+</svg>
